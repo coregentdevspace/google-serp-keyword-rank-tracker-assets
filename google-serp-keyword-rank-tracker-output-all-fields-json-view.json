@@ -1,0 +1,937 @@
+[
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "apify.com",
+    "domainRole": "primary",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 4,
+    "rankingUrl": "https://apify.com/apify/web-scraper",
+    "rankingTitle": "Web Scraper",
+    "otherRankingUrls": [],
+    "observedDepth": 18,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.438Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraper",
+    "previousPosition": 4,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [
+      {
+        "domain": "webscraper.io",
+        "position": 2,
+        "sourceUrl": "https://webscraper.io/"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "webscraper.io",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 2,
+    "rankingUrl": "https://webscraper.io/",
+    "rankingTitle": "Web Scraper Cloud | Enterprise Web Scraping Platform",
+    "otherRankingUrls": [
+      {
+        "url": "https://webscraper.io/web-scraper-extension",
+        "position": 5
+      }
+    ],
+    "observedDepth": 18,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.438Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraper",
+    "previousPosition": 2,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "firecrawl.dev",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 9,
+    "rankingUrl": "https://www.firecrawl.dev/blog/best-web-scraping-tools",
+    "rankingTitle": "13 Best Web Scraping Tools in 2026",
+    "otherRankingUrls": [],
+    "observedDepth": 18,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.438Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "FIRST_SEEN_IN_WATCH",
+    "competitorsAhead": [
+      {
+        "domain": "webscraper.io",
+        "position": 2,
+        "sourceUrl": "https://webscraper.io/"
+      },
+      {
+        "domain": "apify.com",
+        "position": 4,
+        "sourceUrl": "https://apify.com/apify/web-scraper"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "scrapingbee.com",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 18,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.438Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "webscraper.io",
+        "position": 2,
+        "sourceUrl": "https://webscraper.io/"
+      },
+      {
+        "domain": "apify.com",
+        "position": 4,
+        "sourceUrl": "https://apify.com/apify/web-scraper"
+      },
+      {
+        "domain": "firecrawl.dev",
+        "position": 9,
+        "sourceUrl": "https://www.firecrawl.dev/blog/best-web-scraping-tools"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping tools",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "apify.com",
+    "domainRole": "primary",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.377Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping tools",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 2,
+        "sourceUrl": "https://www.scrapingbee.com/blog/web-scraping-tools/"
+      },
+      {
+        "domain": "webscraper.io",
+        "position": 5,
+        "sourceUrl": "https://webscraper.io/"
+      },
+      {
+        "domain": "firecrawl.dev",
+        "position": 10,
+        "sourceUrl": "https://www.firecrawl.dev/blog/best-web-scraping-tools"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping tools",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "webscraper.io",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 5,
+    "rankingUrl": "https://webscraper.io/",
+    "rankingTitle": "Web Scraper Cloud | Enterprise Web Scraping Platform",
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.377Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping tools",
+    "previousPosition": 5,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 2,
+        "sourceUrl": "https://www.scrapingbee.com/blog/web-scraping-tools/"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping tools",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "firecrawl.dev",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 10,
+    "rankingUrl": "https://www.firecrawl.dev/blog/best-web-scraping-tools",
+    "rankingTitle": "13 Best Web Scraping Tools in 2026",
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.377Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping tools",
+    "previousPosition": 10,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 2,
+        "sourceUrl": "https://www.scrapingbee.com/blog/web-scraping-tools/"
+      },
+      {
+        "domain": "webscraper.io",
+        "position": 5,
+        "sourceUrl": "https://webscraper.io/"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping tools",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "scrapingbee.com",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 2,
+    "rankingUrl": "https://www.scrapingbee.com/blog/web-scraping-tools/",
+    "rankingTitle": "17 Best Web Scraping Tools Tested & Ranked For 2026",
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:10.377Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping tools",
+    "previousPosition": 2,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping api",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "apify.com",
+    "domainRole": "primary",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.127Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping api",
+    "previousPosition": 6,
+    "rankMovement": null,
+    "changeType": "NO_LONGER_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 1,
+        "sourceUrl": "https://www.scrapingbee.com/"
+      },
+      {
+        "domain": "firecrawl.dev",
+        "position": 2,
+        "sourceUrl": "https://www.firecrawl.dev/glossary/web-scraping-apis/what-is-web-scraping-api"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping api",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "webscraper.io",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.127Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping api",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 1,
+        "sourceUrl": "https://www.scrapingbee.com/"
+      },
+      {
+        "domain": "firecrawl.dev",
+        "position": 2,
+        "sourceUrl": "https://www.firecrawl.dev/glossary/web-scraping-apis/what-is-web-scraping-api"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping api",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "firecrawl.dev",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 2,
+    "rankingUrl": "https://www.firecrawl.dev/glossary/web-scraping-apis/what-is-web-scraping-api",
+    "rankingTitle": "What is a web scraping API?",
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.127Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping api",
+    "previousPosition": 2,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [
+      {
+        "domain": "scrapingbee.com",
+        "position": 1,
+        "sourceUrl": "https://www.scrapingbee.com/"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "web scraping api",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "scrapingbee.com",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 1,
+    "rankingUrl": "https://www.scrapingbee.com/",
+    "rankingTitle": "ScrapingBee – The Best Web Scraping API",
+    "otherRankingUrls": [],
+    "observedDepth": 20,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.127Z",
+    "source": "serper-google-search",
+    "sourceQuery": "web scraping api",
+    "previousPosition": 1,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "google maps scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "apify.com",
+    "domainRole": "primary",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 1,
+    "rankingUrl": "https://apify.com/compass/crawler-google-places",
+    "rankingTitle": "Google Maps Scraper",
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:13.051Z",
+    "source": "serper-google-search",
+    "sourceQuery": "google maps scraper",
+    "previousPosition": 1,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "google maps scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "webscraper.io",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:13.051Z",
+    "source": "serper-google-search",
+    "sourceQuery": "google maps scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/compass/crawler-google-places"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "google maps scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "firecrawl.dev",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:13.051Z",
+    "source": "serper-google-search",
+    "sourceQuery": "google maps scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/compass/crawler-google-places"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "google maps scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "scrapingbee.com",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:13.051Z",
+    "source": "serper-google-search",
+    "sourceQuery": "google maps scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/compass/crawler-google-places"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "instagram scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "apify.com",
+    "domainRole": "primary",
+    "matchMode": "include-subdomains",
+    "status": "FOUND",
+    "bestOrganicPosition": 1,
+    "rankingUrl": "https://apify.com/apify/instagram-scraper",
+    "rankingTitle": "Instagram Scraper",
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.957Z",
+    "source": "serper-google-search",
+    "sourceQuery": "instagram scraper",
+    "previousPosition": 1,
+    "rankMovement": 0,
+    "changeType": "UNCHANGED",
+    "competitorsAhead": [],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "instagram scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "webscraper.io",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.957Z",
+    "source": "serper-google-search",
+    "sourceQuery": "instagram scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/apify/instagram-scraper"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "instagram scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "firecrawl.dev",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.957Z",
+    "source": "serper-google-search",
+    "sourceQuery": "instagram scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/apify/instagram-scraper"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  },
+  {
+    "recordType": "rankCheck",
+    "schemaVersion": "1.0",
+    "runId": "GfhLzCouNxlPPpaX3",
+    "watchId": "readme-demo",
+    "mode": "monitor",
+    "keyword": "instagram scraper",
+    "country": "us",
+    "language": "en",
+    "trackedDomain": "scrapingbee.com",
+    "domainRole": "competitor",
+    "matchMode": "include-subdomains",
+    "status": "NOT_IN_CHECKED_DEPTH",
+    "bestOrganicPosition": null,
+    "rankingUrl": null,
+    "rankingTitle": null,
+    "otherRankingUrls": [],
+    "observedDepth": 19,
+    "requestedDepth": 20,
+    "pagesFetched": [
+      1,
+      2
+    ],
+    "observedAt": "2026-12-02T14:06:14.957Z",
+    "source": "serper-google-search",
+    "sourceQuery": "instagram scraper",
+    "previousPosition": null,
+    "rankMovement": null,
+    "changeType": "STILL_NOT_IN_CHECKED_DEPTH",
+    "competitorsAhead": [
+      {
+        "domain": "apify.com",
+        "position": 1,
+        "sourceUrl": "https://apify.com/apify/instagram-scraper"
+      }
+    ],
+    "dataQuality": {
+      "coverage": "COMPLETE_FOR_REQUESTED_DEPTH",
+      "positionSemantics": "PROVIDER_PAGE_1+PAGE_RELATIVE_SEQUENTIAL",
+      "localeVerified": true,
+      "sourceCountry": "us",
+      "sourceLanguage": "en",
+      "sourceError": null,
+      "warnings": []
+    }
+  }
+]
